@@ -1,0 +1,13 @@
+# Hansalrl2 Official Website Security & Zero-Cache Headers (edge_headers.toml)
+# Copyright (c) 2016-2027 Hans (@Hansalrl2) / CV Hansalrl Digital Cloud
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(self), geolocation=(self), microphone=()"
+    Cache-Control = "no-store, no-cache, must-revalidate, max-age=0"
+    Pragma = "no-cache"
+    Expires = "0"

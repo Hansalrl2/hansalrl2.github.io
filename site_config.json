@@ -1,0 +1,36 @@
+{
+  "siteName": "Hansalrl2 — Digital Cloud Studio",
+  "owner": "Hans (@Hansalrl2)",
+  "organization": "CV Hansalrl Digital Cloud (Since 2016)",
+  "brand": "XIHANZALIDCLIP",
+  "siteUrl": "https://hansalrl2.github.io/",
+  "repositoryUrl": "https://github.com/Hansalrl2/hansalrl2.github.io",
+  "licenseUrl": "https://github.com/Hansalrl2/hansalrl2.github.io/blob/main/LICENSE",
+  "contactEmail": "hansalrldigitalcloud.id@gmail.com",
+  "defaultTheme": "midnight",
+  "themes": [
+    "midnight",
+    "sanctuary",
+    "sakura",
+    "velvet",
+    "ocean",
+    "cyber",
+    "sunset",
+    "daylight"
+  ],
+  "channels": {
+    "youtube": "https://www.youtube.com/@xihanzalidclip",
+    "tiktok": "https://www.tiktok.com/@xihanzalidclip",
+    "instagram": "https://www.instagram.com/yoyocnkg",
+    "whatsappChannel": "https://whatsapp.com/channel/0029VaGpjVw002TG5u8KXd1k",
+    "telegram": "https://t.me/inihansal",
+    "github": "https://github.com/Hansalrl2",
+    "sociabuzz": "https://sociabuzz.com/xihanzalidclip"
+  },
+  "security": {
+    "encryptionLayers": 5,
+    "zeroCacheAutoPurge": true,
+    "doNotTrackFriendly": true,
+    "antiScraperActive": true
+  }
+}

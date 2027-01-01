@@ -1,30 +1,43 @@
-PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+PROPRIETARY & ALL RIGHTS RESERVED LICENSE
+Official Website: https://hansalrl2.github.io/
+Official Repository: https://github.com/Hansalrl2/hansalrl2.github.io
 
-Copyright (c) 2016-2027 Hans (@Hansalrl2) — CV Hansalrl Digital Cloud.
+Copyright (c) 2016-2027 Hans (@Hansalrl2) — CV Hansalrl Digital Cloud & XIHANZALIDCLIP.
 All Rights Reserved.
 
-Perangkat lunak, kode sumber, desain antarmuka, logika permainan, skrip,
-dokumentasi, dan seluruh aset dalam repositori ini merupakan karya orisinal
-yang dilindungi oleh hukum hak cipta yang berlaku, termasuk Undang-Undang
-Nomor 28 Tahun 2014 tentang Hak Cipta (Republik Indonesia).
+1. SCOPE OF PROTECTION
+This license governs the official website hosted at https://hansalrl2.github.io/ and all
+associated flat-root source files, stylesheets, encrypted payloads, theme definitions,
+scripts, schemas, icons, copy, and visual layouts contained in this repository, including:
+index.html, 404.html, styles.css, themes.css, app.js, security.js, diagnostics.js,
+engine_types.ts, verify_integrity.py, deploy_check.sh, edge_headers.toml, site_schema.sql,
+site_config.json, manifest.json, robots.txt, sitemap.xml, and README.md.
 
-KETENTUAN PENGGUNAAN:
-1. Pengunjung hanya diizinkan melihat isi repositori ini dan mengakses
-   halaman live resminya untuk penggunaan pribadi yang wajar.
-2. DILARANG KERAS menyalin, mengunduh untuk publikasi ulang, memodifikasi,
-   menggabungkan, menerbitkan ulang, atau mendistribusikan sebagian maupun
-   seluruh kode tanpa izin tertulis dari pemilik hak cipta.
-3. DILARANG KERAS melakukan recode, re-brand, menghapus identitas/kredit
-   pengembang, atau mengklaim karya ini sebagai milik pihak lain.
-4. DILARANG KERAS menggunakan sebagian maupun seluruh isi repositori ini
-   untuk tujuan komersial, dijual kembali, atau dijadikan bagian dari
-   produk/layanan berbayar tanpa persetujuan tertulis.
+2. PERMITTED USE
+Visitors are granted a limited, non-exclusive, revocable license to view and interact with
+the live website at https://hansalrl2.github.io/ through a standard web browser for
+personal, non-commercial use only.
 
-PERANGKAT LUNAK INI DISEDIAKAN "SEBAGAIMANA ADANYA" TANPA JAMINAN APA PUN.
-Pelanggaran terhadap ketentuan lisensi ini dapat dikenakan sanksi sesuai
-ketentuan hukum hak cipta yang berlaku serta pelaporan DMCA takedown.
+3. STRICTLY PROHIBITED ACTIONS
+Without prior written permission from Hans (@Hansalrl2), you may NOT:
+  a) Copy, clone, mirror, scrape, harvest, or redistribute the website or its source files.
+  b) Reverse-engineer, deobfuscate, decrypt, or tamper with app.js or security modules.
+  c) Repackage, rebrand, or republish any part of this website (including via automated
+     code-generation or cloning tools) under another domain, repository, or commercial service.
+  d) Remove or alter copyright notices, watermarks, or attribution to Hans (@Hansalrl2)
+     and CV Hansalrl Digital Cloud.
 
-Pemilik Hak Cipta : Hans (@Hansalrl2) — CV Hansalrl Digital Cloud
-Website Resmi     : https://hansalrl.zone.id
-Telegram          : https://t.me/inihansal
-Email             : hansalrldigitalcloud.id@gmail.com
+4. PRIVACY & SECURITY COMMITMENT
+This website operates client-side with zero third-party tracking cookies, respects browser
+Do Not Track (DNT) and Global Privacy Control (GPC) preferences, and does not collect or
+sell personal visitor data.
+
+5. LEGAL ENFORCEMENT
+Protected under Indonesian Copyright Law (Undang-Undang Republik Indonesia Nomor 28 Tahun
+2014 tentang Hak Cipta) and international copyright treaties (Berne Convention / DMCA).
+
+6. OFFICIAL CONTACT & LICENSING INQUIRIES
+Owner    : Hans (@Hansalrl2) — CV Hansalrl Digital Cloud
+Email    : hansalrldigitalcloud.id@gmail.com
+Website  : https://hansalrl2.github.io/
+GitHub   : https://github.com/Hansalrl2
