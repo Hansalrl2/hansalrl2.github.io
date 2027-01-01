@@ -19,7 +19,7 @@
 ## <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="26" alt="Wave"/> Tentang Aku
 
 - 🌸 **Brand & Studio**: **CV Hansalrl Digital Cloud (Since 2016)** & **XIHANZALIDCLIP**
-- 🌐 **Website Resmi Sementara**: **[hansalrl2.github.io](https://hansalrl2.github.io/)** *(Cuaca dunia, jadwal sholat & kiblat, kalender Jawa & cek weton, tasbih digital, kalkulator zakat, mood harian, sensor otomatis, 8 mini-game, auto-sync karya, dan asisten AI — Full Encrypted Shield)*
+- 🌐 **Website Resmi Sementara**: **[hansalrl2.github.io](https://hansalrl2.github.io/)** *(Rumah resmi karya, cerita di balik layar, channel sosial media, serta ruang interaktif Hans)*
 - 📍 **Lokasi**: Central Java, Indonesia (`UTC+7 / WIB`)
 - 💻 **Fokus**: Bot WhatsApp & Telegram, PWA Lintas Terminal, Automasi Backend, Web Interaktif, dan Konten Kreatif
 - 📫 **Kontak Bisnis**: `hansalrldigitalcloud.id@gmail.com`
@@ -49,7 +49,7 @@
 
 ## 🚀 Project Unggulan & Bot Open-Source
 
-- **[hansalrl2.github.io](https://github.com/Hansalrl2/hansalrl2.github.io)** — Website resmi sementara interaktif bernuansa Emerald & Rose Blossom dengan auto-sync GitHub, sensor otomatis, cuaca dunia, jadwal sholat & kiblat, kalender Jawa & cek weton, tasbih digital, kalkulator zakat, mood harian, 8 mini-game, dan **enkripsi penuh + gerbang keamanan**.
+- **[hansalrl2.github.io](https://github.com/Hansalrl2/hansalrl2.github.io)** — Website resmi sementara interaktif bernuansa Emerald & Rose Blossom dengan auto-sync GitHub, sensor otomatis, cuaca dunia, jadwal sholat & kiblat, kalender Jawa & cek weton, tasbih digital, kalkulator zakat, mood harian, 9 mini-game, dan **enkripsi penuh + gerbang keamanan**.
   [![Stars](https://img.shields.io/github/stars/Hansalrl2/hansalrl2.github.io?style=flat-square&color=ec4899)](https://github.com/Hansalrl2/hansalrl2.github.io)
 - **[ClipForge Studio](https://github.com/Hansalrl2/clipforge-studio)** — Creator studio & PWA on-device lintas terminal (Termux Android, Windows Terminal, Git Bash, macOS iTerm2, Linux Bash, iOS iSH/a-Shell) dengan 6-engine scraper & WA Sticker Audio builder.
   [![Stars](https://img.shields.io/github/stars/Hansalrl2/clipforge-studio?style=flat-square&color=4c7a58)](https://github.com/Hansalrl2/clipforge-studio)
